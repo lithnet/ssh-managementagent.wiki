@@ -6,7 +6,7 @@ The ```import-mapping``` element contains instructions for the MA to extract obj
 * [[object-filters]] (optional)
 * [[modification-type-mappings]] (required for delta import operations, must not be present on a full import operation)
 *Example*
-```
+```xml
 <import-mapping>
     <object-extract><#[[CDATA[[^(?<accountName>.+)?:\*?:(?<gid>.+)?:(?<members>.+)?$]]]]></object-extract>
     <multivalue-extracts>
