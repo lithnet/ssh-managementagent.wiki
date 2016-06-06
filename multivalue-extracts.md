@@ -9,7 +9,7 @@ The ```<multivalue-extracts>``` element is optional, but if it is present, it mu
 | --- | --- | --- |
 | capture-group-name | The name of the capture group defined in the [[object-extract]] element that contains the values to extract | Any valid regular expression capture group name |
 | attribute| The name multivalued attribute to insert the extracted values into | Any multivalued attribute defined in the MA schema for the specified object class |
-The inner text of the element should contain the regular expression used to find the values within the string. Standard [[url:.NET regular expression syntax|http://msdn.microsoft.com/en-us/library/hs600312.aspx]] is used. Capture groups are not required. All matches found in the string will be treated as values to add to the multivalued attribute.
+The inner text of the element should contain the regular expression used to find the values within the string. Standard [NET regular expression syntax](http://msdn.microsoft.com/en-us/library/hs600312.aspx) is used. Capture groups are not required. All matches found in the string will be treated as values to add to the multivalued attribute.
 
 ### Example
 ```xml
