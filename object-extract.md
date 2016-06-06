@@ -15,4 +15,4 @@ The example above extracts the ```accountName```, ```gid```, and ```member``` va
 ```xml
 <object-extract><![CDATA[^(?<changeType>[[ard]]):(?<accountName>.+)?:\*?:(?<gid>.+)?:(?<members>.+)?$]]></object-extract>
 ```
-The example above extracts the ```accountName```, ```gid```, and ```member``` values from each line of the result output, and extracts the [[changeType]] value as either ```a```, ```r``` or ```d``` (add, replace and delete respectively), for use with a delta import. See [[modification-type-mappings]] for more information.
+The example above extracts the ```accountName```, ```gid```, and ```member``` values from each line of the result output, and extracts the changeType value as either ```a```, ```r``` or ```d``` (add, replace and delete respectively), for use with a delta import. See [[modification-type-mappings]] for more information.
