@@ -6,13 +6,13 @@ Standard [NET regular expression syntax](http://msdn.microsoft.com/en-us/library
 Multi-valued attributes can be extracted with the object-extract element, and further parsed with the [[multi-valued-extract]] function.
 
 ### Example - Full Import
-```
-<object-extract><#[[CDATA[[^(?<accountName>.+)?:\*?:(?<gid>.+)?:(?<members>.+)?$]]]]></object-extract>
+```xml
+<object-extract><![CDATA[^(?<accountName>.+)?:\*?:(?<gid>.+)?:(?<members>.+)?$]]></object-extract>
 ```
 The example above extracts the ```accountName```, ```gid```, and ```member``` values from each line of the result output
 
 ### Example - Delta Import
-```
-<object-extract><#[[CDATA[[^(?<changeType>[[ard]]):(?<accountName>.+)?:\*?:(?<gid>.+)?:(?<members>.+)?$]]]]></object-extract>
+```xml
+<object-extract><![CDATA[^(?<changeType>[[ard]]):(?<accountName>.+)?:\*?:(?<gid>.+)?:(?<members>.+)?$]]></object-extract>
 ```
 The example above extracts the ```accountName```, ```gid```, and ```member``` values from each line of the result output, and extracts the [[changeType]] value as either ```a```, ```r``` or ```d``` (add, replace and delete respectively), for use with a delta import. See [[modification-type-mappings]] for more information.
