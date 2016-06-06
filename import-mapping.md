@@ -8,9 +8,9 @@ The ```import-mapping``` element contains instructions for the MA to extract obj
 *Example*
 ```xml
 <import-mapping>
-    <object-extract><#[[CDATA[[^(?<accountName>.+)?:\*?:(?<gid>.+)?:(?<members>.+)?$]]]]></object-extract>
+    <object-extract><![CDATA[^(?<accountName>.+)?:\*?:(?<gid>.+)?:(?<members>.+)?$]]></object-extract>
     <multivalue-extracts>
-        <multivalue-extract capture-group-name="members" attribute="member"><#[[CDATA[[[[\w\d- ]]+]]]]></multivalue-extract>
+        <multivalue-extract capture-group-name="members" attribute="member"><![CDATA[\w\d- ]+]]></multivalue-extract>
     </multivalue-extracts>
     <attribute-transformations>
         <attribute-transformation attribute="member" regex-find=".+" regex-replace="cn=$&amp;,ou=users"/>
