@@ -1,5 +1,5 @@
 ## object-extract
-The ```<object-extract>``` element contains a regular expression that is used to parse results from synchronous command that are marked as [[containing objects|synchronous commands]].
+The ```<object-extract>``` element contains a regular expression that is used to parse results from synchronous command that are marked as [[containing objects|commands]].
 
 Standard [NET regular expression syntax](http://msdn.microsoft.com/en-us/library/hs600312.aspx) is used, with [named capture groups](http://msdn.microsoft.com/en-us/library/bs2twtah.aspx#named_matched_subexpression) used to extract the attributes. Unnamed capture groups are ignored, as are any capture groups with names that were not found in the schema, unless they are defined in a [[multivalue-extract|multivalue-extracts]].
 
