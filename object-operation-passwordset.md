@@ -9,7 +9,7 @@ The ```<object-operation>``` element must contain the following attributes;
 | --- | --- | --- |
 | xsi:type| The type of object-operation | This value must be ```sshma:object-operation-PasswordSet``` |
 ### Allowed Declarations
-During a password set operation, only the following [[value declarations]] can be used
+During a password set operation, only the following [[value declarations|value declaration]] can be used
 * {dn}
 * {newpassword}
 
