@@ -8,7 +8,7 @@ The ```<object-operation>``` element must contain the following attributes
 | XML Attribute Name | Description | Allowed Values |
 | --- | --- | --- |
 | xsi:type| The type of object-operation | This value must be ```sshma:object-operation-ExportAdd``` |
-Export operations can use rules to determine if the command should be executed or not. See [[Object Export Commands|synchronous commands#ObjectExportCommands]] for more information.
+Export operations can use rules to determine if the command should be executed or not. See [[Object Export Commands|command]] for more information.
 
 ### Allowed Declarations
 During an export add operation, the following [[value declarations|value declaration]] can be used 
