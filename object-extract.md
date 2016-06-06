@@ -3,7 +3,7 @@ The ```<object-extract>``` element contains a regular expression that is used to
 
 Standard [NET regular expression syntax](http://msdn.microsoft.com/en-us/library/hs600312.aspx) is used, with [named capture groups](http://msdn.microsoft.com/en-us/library/bs2twtah.aspx#named_matched_subexpression) used to extract the attributes. Unnamed capture groups are ignored, as are any capture groups with names that were not found in the schema, unless they are defined in a [[multivalue-extract|multivalue-extracts]].
 
-Multi-valued attributes can be extracted with the object-extract element, and further parsed with the [[multivalued-extract]] function.
+Multi-valued attributes can be extracted with the object-extract element, and further parsed with the [[multivalue-extracts]] function.
 
 ### Example - Full Import
 ```xml
