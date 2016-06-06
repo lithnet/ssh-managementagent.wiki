@@ -8,7 +8,7 @@ The ```<object-filters>``` is optional, but if it is present, must contain one o
 | XML Attribute | Description | Allowed Values |
 | --- | --- | --- |
 | attribute | The name of the attribute to filter upon | Any attribute defined in the MA schema for the specified object class |
-| operator | The operator to use when evaluating the value | See [[allowed value comparison operations]] |
+| operator | The operator to use when evaluating the value | See [[allowed value comparison operations|value-operator]] |
 The inner text of the element must contain the value to test.
 
 ### Example
