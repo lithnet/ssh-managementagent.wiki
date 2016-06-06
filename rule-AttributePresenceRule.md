@@ -7,7 +7,7 @@ The ```<rule>``` element must contain the following attributes;
 | --- | --- | --- |
 | xsi:type| The type of rule | This value must be ```sshma:rule-AttributePresenceRule``` |
 | id | The unique ID for the rule. This is used to reference the rule in the [[command|commands]] object | Any string value that has not been used elsewhere in the XML file |
-| attribute | The attribute to evaluate | Any attribute defined in the [schema] that is present on the class of object being evaluated |
+| attribute | The attribute to evaluate | Any attribute defined in the [[schema]] that is present on the class of object being evaluated |
 | operator | The operator to use during the evaluation | Either ```IsPresent``` or ```NotPresent``` |
 ### Example
 ```
