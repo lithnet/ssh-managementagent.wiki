@@ -3,7 +3,7 @@ The MA uses an XML-based configuration file to define what the capabilities and 
 
 Multiple MAs can be configured by using a different configuration file for each target system.
 
-The MA uses an XSD schema to validate the XML structure, and also provide auto-complete functionality when editing in a XSD-aware editor such as Visual Studio. It is recommended to open the XML file in Visual Studio for editing, and ensure the Lithnet.SSHMA.xsd file is in the same folder as the XML file. 
+The MA uses an XSD schema to validate the XML structure, and also provide auto-complete functionality when editing in a XSD-aware editor such as Visual Studio. It is recommended to open the XML file in Visual Studio for editing, and ensure the [Lithnet.SSHMA.xsd](https://github.com/lithnet/ssh-managementagent/blob/master/src/Lithnet.SshMA/MAConfig/Lithnet.SSHMA.xsd) file is in the same folder as the XML file. 
 
 *WARNING: The XML file is validated against the schema each time it is loaded by the MA and if the validation fails, the MA will not load. Editing the file without a schema-aware editor is not recommended.*
 
