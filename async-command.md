@@ -1,5 +1,5 @@
 ## ```<async-command>``` (asynchronous command)
-Asynchronous commands are used when a command may prompt the user for additional input after the command has executed, but before it exits. A common example of this is a password change command that executes and then prompts the user to enter their password. A [synchronous command|command] is not capable of responding to this input request, unless the command supports piping the information in from the command line.
+Asynchronous commands are used when a command may prompt the user for additional input after the command has executed, but before it exits. A common example of this is a password change command that executes and then prompts the user to enter their password. A [[synchronous command|command]] is not capable of responding to this input request, unless the command supports piping the information in from the command line.
 ## Supported behaviours
 Asynchronous commands support the following behaviours: 
 * Providing additional input to the standard input (stdin) after a command has been executed. If the program being executed does not require additional user input, use a [[synchronous command|command]] instead
